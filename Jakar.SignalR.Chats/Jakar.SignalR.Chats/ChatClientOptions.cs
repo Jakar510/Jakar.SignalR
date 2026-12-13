@@ -8,15 +8,6 @@ using Microsoft.AspNetCore.Http.Connections.Client;
 namespace Jakar.SignalR.Chats;
 
 
-[JsonSerializable(typeof(ChatRoom))]
-[JsonSerializable(typeof(ChatRoomCollection))]
-[JsonSerializable(typeof(ChatUserCollection))]
-[JsonSerializable(typeof(InstantMessageCollection))]
-[JsonSourceGenerationOptions(JsonSerializerDefaults.Web, UseStringEnumConverter = true)]
-public sealed partial class ChatClientJsonContext : JsonSerializerContext;
-
-
-
 public sealed class ChatClientOptions
 {
     /// <summary> The server, e.g. <c>https://chat.example.com</c>. Required. </summary>

@@ -5,8 +5,6 @@ namespace Jakar.SignalR.Chats;
 
 
 [Serializable]
-[JsonConverter(typeof(CollectionAlertsJsonConverter<ChatUserCollection, ChatUser>))]
-[JsonModel(typeof(ChatClientJsonContext))]
 public sealed partial class ChatUserCollection : ConcurrentObservableCollection<ChatUserCollection, ChatUser>, ICollectionAlerts<ChatUserCollection, ChatUser>
 {
     public ChatUserCollection() : this(DEFAULT_CAPACITY) { }
@@ -56,8 +54,6 @@ public sealed partial class ChatUserCollection : ConcurrentObservableCollection<
 
 /// <summary> A room's messages, in <see cref="InstantMessage.Sequence" /> order; messages still being sent come last. </summary>
 [Serializable]
-[JsonConverter(typeof(CollectionAlertsJsonConverter<InstantMessageCollection, InstantMessage>))]
-[JsonModel(typeof(ChatClientJsonContext))]
 public sealed partial class InstantMessageCollection : ConcurrentObservableCollection<InstantMessageCollection, InstantMessage>, ICollectionAlerts<InstantMessageCollection, InstantMessage>
 {
     public InstantMessageCollection() : this(DEFAULT_CAPACITY) { }
@@ -110,8 +106,6 @@ public sealed partial class InstantMessageCollection : ConcurrentObservableColle
 ///     <see cref="ShowAll" />; JSON always has all of them.
 /// </summary>
 [Serializable]
-[JsonConverter(typeof(CollectionAlertsJsonConverter<ChatRoomCollection, ChatRoom>))]
-[JsonModel(typeof(ChatClientJsonContext))]
 public sealed partial class ChatRoomCollection : ConcurrentObservableCollection<ChatRoomCollection, ChatRoom>, ICollectionAlerts<ChatRoomCollection, ChatRoom>
 {
     public ChatRoomCollection() : this(DEFAULT_CAPACITY) { }

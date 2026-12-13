@@ -36,7 +36,7 @@ public enum HubEventType : byte
 ///     instead.
 /// </summary>
 [Serializable]
-[JsonModel(typeof(ChatJsonContext))]
+[JsonModel]
 public sealed partial class HubEvent : BaseClass<HubEvent>, IEqualComparable<HubEvent>
 {
     public HubEvent() { }

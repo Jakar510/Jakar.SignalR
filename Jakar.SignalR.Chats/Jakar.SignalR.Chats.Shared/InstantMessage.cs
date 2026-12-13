@@ -18,7 +18,7 @@ namespace Jakar.SignalR.Chats;
 ///     </para>
 /// </remarks>
 [Serializable]
-[JsonModel(typeof(ChatJsonContext))]
+[JsonModel]
 public sealed partial class InstantMessage : BaseClass<InstantMessage>, IEqualComparable<InstantMessage>
 {
     public static readonly InstantMessage[] Empty = [];

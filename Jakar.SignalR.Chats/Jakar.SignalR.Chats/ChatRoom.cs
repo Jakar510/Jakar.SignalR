@@ -15,7 +15,7 @@ namespace Jakar.SignalR.Chats;
 ///     which only mean something while connected.
 /// </remarks>
 [Serializable]
-[JsonModel(typeof(ChatClientJsonContext))]
+[JsonModel]
 public sealed partial class ChatRoom : BaseClass<ChatRoom>, IEqualComparable<ChatRoom>
 {
     private readonly Lock                   __lock   = new();

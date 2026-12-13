@@ -6,7 +6,7 @@ namespace Jakar.SignalR.Chats;
 
 /// <summary> What a client needs after joining (or rejoining) a room: who is in it, and its latest messages. </summary>
 [Serializable]
-[JsonModel(typeof(ChatJsonContext))]
+[JsonModel]
 public sealed partial record ChatRoomState
 {
     public                      InstantMessage[] Messages { get; init; } = InstantMessage.Empty;
@@ -24,7 +24,7 @@ public sealed partial record ChatRoomState
 ///     Either way the page is in ascending <see cref="InstantMessage.Sequence" /> order.
 /// </remarks>
 [Serializable]
-[JsonModel(typeof(ChatJsonContext))]
+[JsonModel]
 public sealed partial record HistoryQuery
 {
     public const int DEFAULT_COUNT = 50;

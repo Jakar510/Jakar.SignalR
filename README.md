@@ -79,3 +79,15 @@ to marshal them to its own thread.
 | `JoinRoom` / `LeaveRoom`         | a user enters a room / is no longer in it on any connection        | the room                                       |
 | `Disconnection` / `Reconnection` | a user's connection drops (not a logout) / comes back              | the room                                       |
 | `Typing`                         | a user is typing                                                   | the room, apart from the user's own connection |
+
+## Versioning
+
+Versions are **`<.NET major>.<package major>.<package minor>`**, the scheme every `Jakar.*` library uses:
+
+| Part | Meaning | Example |
+|---|---|---|
+| .NET major | The .NET version the package targets. Moving to a new .NET release changes it. | **10**.1.0 targets .NET 10 |
+| Package major | Breaking changes: removed or changed public API, or a different wire format. The minor resets. | 10.**2**.0 → 10.**3**.0 |
+| Package minor | New features and fixes that don't break existing code. | 10.2.**0** → 10.2.**1** |
+
+A new package starts at `<.NET major>.1.0`. Pre-releases add a suffix: `10.1.0-beta.1`.

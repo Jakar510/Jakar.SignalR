@@ -2,7 +2,7 @@
 
     <PropertyGroup>
         <PackageId>Jakar.SignalR.Chats.Shared</PackageId>
-        <Version>10.1.0-alpha.1</Version>
+        <Version>11.1.0-alpha.1</Version>
         <Description>The models and strongly typed contracts (IChatHub, IChatClient) shared by the Jakar.SignalR.Chats chat client and server.</Description>
         <PackageTags>signalr chat realtime hub contracts</PackageTags>
         <RootNamespace>Jakar.SignalR.Chats</RootNamespace>
@@ -10,7 +10,10 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <PackageReference Include="Jakar.Core" />
         <PackageReference Include="Jakar.Extensions"/>
+        <PackageReference Include="Jakar.Json.SignalR"/>
+        <PackageReference Include="Jakar.Users"/>
         <PackageReference Include="Microsoft.AspNetCore.SignalR.Protocols.Json"/>
     </ItemGroup>
 

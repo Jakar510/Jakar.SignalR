@@ -17,7 +17,7 @@ public interface IChatUser : IUserID
 ///     for display.
 /// </summary>
 [Serializable]
-[JsonModel(typeof(ChatJsonContext))]
+[JsonModel]
 public sealed partial class ChatUser : BaseClass<ChatUser>, IChatUser, IEqualComparable<ChatUser>
 {
     public static readonly ChatUser Empty = new();
